@@ -30,5 +30,5 @@ Soletta Project has some components, provided by different repositories:
 
 # Documentation
 
-See [Server API Documentation]
+See [[Server API Documentation]]
 
