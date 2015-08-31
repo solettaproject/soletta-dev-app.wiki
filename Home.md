@@ -28,7 +28,7 @@ Soletta Project has some components, provided by different repositories:
  * Soletta Development Application - [repo](https://github.com/solettaproject/soletta-dev-app)
  * [[Soletta Machine Learning]] - [repo](https://github.com/solettaproject/soletta-machine-learning) - [[Getting Started on SML]]
 
-# Server API Documentation
+# Documentation
 
-The server API documantation can be found [here][[Server API Documentation]]
+See [Server API Documentation]
 
