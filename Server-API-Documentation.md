@@ -1,3 +1,7 @@
+It is possible to use **Soletta Development Application** without a browser, it is necessary to communicate with the server with HTTP GET/POST requests. 
+
+The following describes what parameters and returns is expected when this communication is established.
+
 | Action                 | Method - API URL             | Paramter Name                    | Return Format |
 | :-------------------------------|:--------------------------------------| :-----------------------------| :----------------|
 | Get Journald System             | GET - /api/journald/                  |  None                      | JSON          |
