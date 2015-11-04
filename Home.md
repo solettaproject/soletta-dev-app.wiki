@@ -32,3 +32,11 @@ Soletta Project has some components, provided by different repositories:
 
 See [[Server API Documentation]]
 
+# Screenshots
+![](http://solettaproject.github.io/imgs/soletta-dev-app/devapp-syntax-highlight.png)
+![](http://solettaproject.github.io/imgs/soletta-dev-app/devapp-running-example.png)
+![](http://solettaproject.github.io/imgs/soletta-dev-app/devapp-code.png)
+![](http://solettaproject.github.io/imgs/soletta-dev-app/devapp-svg.png)
+![](http://solettaproject.github.io/imgs/soletta-dev-app/devapp-journal.png)
+![](http://solettaproject.github.io/imgs/soletta-dev-app/devapp-cheatsheet.png)
+
